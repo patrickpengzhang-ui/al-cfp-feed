@@ -5,8 +5,36 @@
     <link>https://linguistlist.org/</link>
     <description>Aggregated, filtered feed of calls for papers and conference announcements relevant to applied linguistics, crawled and pulled from LINGUIST List, Ling Alert, WikiCFP and other sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 08:43:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:41:22 +0000</lastBuildDate>
     <generator>al_cfp_crawler.py</generator>
+    <item>
+      <title>[LINGUIST List — Calls for Papers] Calls: Linguistic Minorities and Society - &quot;Special Issue: Community Translation and Interpreting as Means of Language Access&quot; (Jrnl)</title>
+      <link>https://linguistlist.org/issues/37/4077/</link>
+      <guid isPermaLink="false">https://linguistlist.org/issues/37/4077/</guid>
+      <pubDate>Fri, 04 Dec 2026 07:05:02 -0500</pubDate>
+      <description>In multilingual societies, access to information, public services, and full civic participation often depend on translation and interpreting practices that respond to the realities of marginalized linguistic groups. Community translation and interpreting (CTI), also known as public service translation and interpreting, are defined as services enabling members of multilingual societies to access information and participate actively (Taibi &amp; Ozolins, 2016; Hale, 2007). As such, these have become i</description>
+    </item>
+    <item>
+      <title>[LINGUIST List — Conference Announcements] Confs: Workshop on the Effects of Multilingualism on Language Learning and Cognition</title>
+      <link>https://linguistlist.org/issues/37/4073/</link>
+      <guid isPermaLink="false">https://linguistlist.org/issues/37/4073/</guid>
+      <pubDate>Fri, 04 Dec 2026 06:05:01 -0500</pubDate>
+      <description>How does experience with two or more languages shape language learning and cognition in children? How do these relationships vary across language pairs, learning contexts, and developmental profiles? This workshop brings together researchers studying child multilingualism from linguistic, developmental, and cognitive perspectives to compare findings across populations and foster new collaborations. We invite abstracts for 20-minute talks followed by 10 minutes of discussion. The main focus of</description>
+    </item>
+    <item>
+      <title>[LINGUIST List — Conference Announcements] Confs: Asia-Pacific Teaching and Learning in Action Symposium on Language Education</title>
+      <link>https://linguistlist.org/issues/37/4069/</link>
+      <guid isPermaLink="false">https://linguistlist.org/issues/37/4069/</guid>
+      <pubDate>Fri, 04 Dec 2026 05:05:02 -0500</pubDate>
+      <description>Hosted at Chang Jung Christian University in historic Tainan, Taiwan from 30 April to 2 May 2027 (Japan&#x27;s Golden Week), ATLAS 2027 makes history as the first conference organized by any JALT chapter outside Japan. Presented by Okinawa JALT in partnership with CJCU, the Asia-Pacific Teaching and Learning in Action Symposium on Language Education focuses on practical, real-world classroom impact across five strands—language teaching and learning, language acquisition and applied linguistics, cultu</description>
+    </item>
+    <item>
+      <title>[LINGUIST List — Conference Announcements] Confs: SIGTYP 2027 Shared Task on Morph Segmentaion and Root Identification</title>
+      <link>https://linguistlist.org/issues/37/4049/</link>
+      <guid isPermaLink="false">https://linguistlist.org/issues/37/4049/</guid>
+      <pubDate>Thu, 03 Dec 2026 04:05:02 -0500</pubDate>
+      <description>We are pleased to announce the first Call for Participation for the SIGTYP 2027 Shared Task on Morph Segmentation and Root Identification, organised as part of the Ninth Workshop on Research in Computational Linguistic Typology and Multilingual NLP (SIGTYP 2027), co-located with COLING 2027. Morphological segmentation is fundamental to understanding how words are structured across languages. However, computational approaches to morphology remain underdeveloped, with existing resources and ben</description>
+    </item>
     <item>
       <title>[LINGUIST List — Conference Announcements] Confs: Language Assessment Research Conference 2027</title>
       <link>https://linguistlist.org/issues/37/4034/</link>
@@ -34,27 +62,6 @@
       <guid isPermaLink="false">https://linguistlist.org/issues/37/4019/</guid>
       <pubDate>Tue, 01 Dec 2026 09:05:02 -0500</pubDate>
       <description>Approaches to Migration, Language and Identity (AMLI) is an interdisciplinary conference series bringing together researchers from linguistics, the humanities and social sciences to examine the intersections of human mobility, linguistic practices, identity and belonging. Previous editions have been hosted by the University of Lausanne (2017), the University of Sussex (online, 2021), the University of Zurich (2023) and Liverpool Hope University (2025). The sixth edition will take place in Naples</description>
-    </item>
-    <item>
-      <title>[LINGUIST List — Conference Announcements] Confs: 2nd Workshop on Multilingual Processing in Psycholinguistics and Technology</title>
-      <link>https://linguistlist.org/issues/37/4007/</link>
-      <guid isPermaLink="false">https://linguistlist.org/issues/37/4007/</guid>
-      <pubDate>Tue, 01 Dec 2026 05:05:02 -0500</pubDate>
-      <description>The Universitat Oberta de Catalunya (UOC) will host the second edition of MPPT, bringing together scholars working on multilingualism and multilingual processing from syntactic, phonological, semantic and pragmatic perspectives, as well as researchers investigating the technological side of multilingualism and developing computational models of language processing and language acquisition. The workshop will provide an opportunity to discuss established theoretical approaches and current resea</description>
-    </item>
-    <item>
-      <title>[LINGUIST List — Conference Announcements] Confs: 34th Annual Conference of ICC - the International Language Association</title>
-      <link>https://linguistlist.org/issues/37/3991/</link>
-      <guid isPermaLink="false">https://linguistlist.org/issues/37/3991/</guid>
-      <pubDate>Mon, 30 Nov 2026 07:05:02 -0500</pubDate>
-      <description>ICC - the International Language Association warmly invites language educators, researchers, teacher educators and practitioners to its 34th Annual Conference, hosted by Munster Technological University (MTU), Bishopstown campus, Cork, Ireland, from 23 to 25 April 2027. Under the theme ‘Language Teaching 2030: People, Technology and Change’, the conference will explore the future of language education through research, policy and classroom practice. Thematic Strands: - People and Inclusi</description>
-    </item>
-    <item>
-      <title>[LINGUIST List — Conference Announcements] Confs: Section 11 at the 40th Romanistiktag - Digital Spaces for Romance Languages in the Age of AI: Language Variation and Minority Languages</title>
-      <link>https://linguistlist.org/issues/37/3988/</link>
-      <guid isPermaLink="false">https://linguistlist.org/issues/37/3988/</guid>
-      <pubDate>Mon, 30 Nov 2026 06:05:02 -0500</pubDate>
-      <description>The increasing digitalisation of society is transforming forms of communication, reading and writing practices, while also having an impact on the visibility, representation and mediation of linguistic diversity across Romance languages. As Marshall McLuhan predicted earlier, “with the transition from the age of print to the electronic age, the world would become a global village in which everyone could connect with everyone else at any time” (Rödel/Zeman 2024: 1). Today, this prediction has bec</description>
     </item>
     <item>
       <title>[LINGUIST List — Calls for Papers] Calls: Polyphonie - &quot;Issue 01/2027&quot; (Jrnl)</title>
@@ -90,20 +97,6 @@
       <guid isPermaLink="false">https://linguistlist.org/issues/37/3573/</guid>
       <pubDate>Fri, 30 Oct 2026 11:05:01 -0400</pubDate>
       <description>Guest Editors: Dr. Mingyu Wan and Prof. Dr. Chu Ren Huang Special Issue website and submit: https://www.mdpi.com/journal/data/special_issues/EL33J55Y9Z Current publications: 7 Indicative topics include, but are not limited to: (1) data quality, curation and annotation for NLP; (2) corpus linguistics and data‑driven language analysis; (3) representation learning and large language models with linguistic grounding; (4) cognition‑, perception‑ and embodiment‑aware NLP; (5) linked</description>
-    </item>
-    <item>
-      <title>[LINGUIST List — Calls for Papers] Calls: Interpretation and Discourse Analysis Journal - &quot;Volume 8 Issue 1&quot; (Jrnl)</title>
-      <link>https://linguistlist.org/issues/37/3563/</link>
-      <guid isPermaLink="false">https://linguistlist.org/issues/37/3563/</guid>
-      <pubDate>Thu, 29 Oct 2026 14:05:02 -0400</pubDate>
-      <description>Interpretation and Discourse Analysis Journal invites scholars and researchers to submit original and unpublished manuscripts for its forthcoming issue. The journal welcomes contributions in theoretical and applied linguistics, Literature Studies, language education and pedagogy, second and foreign language acquisition, discourse analysis, translation and interpreting studies, sociolinguistics, language and technology, artificial intelligence in linguistics and language education, as well as</description>
-    </item>
-    <item>
-      <title>[LINGUIST List — Calls for Papers] Calls: TESL Canada Journal - &quot;Special Issue - Rethinking Evidence of Language Learning: Emerging Perspectives on Assessment&quot; (Jrnl)</title>
-      <link>https://linguistlist.org/issues/37/3516/</link>
-      <guid isPermaLink="false">https://linguistlist.org/issues/37/3516/</guid>
-      <pubDate>Mon, 26 Oct 2026 11:05:01 -0400</pubDate>
-      <description>TESL Canada Journal Call For Papers: Special Issue Spring 2028 Guest Editors: Heike Neumann (Concordia University) Carol Johnson (Université du Québec à Montréal) Rethinking Evidence of Language Learning: Emerging Perspectives on Assessment Assessment is fundamentally concerned with the collection and interpretation of evidence to support claims about language learning and proficiency. As language use, learning environments, and assessment practices continue to evolve, long-standin</description>
     </item>
     <item>
       <title>[WikiCFP — Linguistics] MDTT 2027</title>
